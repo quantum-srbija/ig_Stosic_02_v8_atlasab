@@ -278,11 +278,11 @@ last: [4, 5, 6, 11, 12, 18, 28]
 {'strength_U1': 0.036373, 'strength_U2': 0.49714, 'winner': 'U2_overdue', 'delta_U1-U2': -0.460768}
 
 === next U1 (pair) ===
-[9, 10, 16, 19, 25, 29, 32]
+[9, x, 16, y, 25, z, 32]
 === next U2 (overdue) ===
-[2, 9, 14, 19, 25, 33, 36]
+[2, x, 14, y, 25, z, 36]
 
 === next (ig_02_v8 pobednik) ===
-next: [2, 9, 14, 19, 25, 33, 36]
+next: [2, x, 14, y, 25, z, 36]
 overlap last: []
 """
